@@ -1,4 +1,3 @@
-
 import Quiz from "./quiz.js";
 import Question from "./question.js";
 
@@ -13,7 +12,7 @@ function showFormError(message) {
   form.querySelector(".form-error")?.remove();
   form.insertAdjacentHTML(
     "beforeend",
-    `<div class="form-error"><i class="fa-solid fa-circle-exclamation"></i> ${message}</div>`
+    `<div class="form-error"><i class="fa-solid fa-circle-exclamation"></i> ${message}</div>`,
   );
 }
 
@@ -72,7 +71,7 @@ function showResults(quiz) {
               <span class="leaderboard-rank">#${i + 1}</span>
               <span class="leaderboard-name">${escapeHtml(s.name)}</span>
               <span class="leaderboard-score">${s.percentage}%</span>
-            </li>`
+            </li>`,
             )
             .join("")}
         </ul>
